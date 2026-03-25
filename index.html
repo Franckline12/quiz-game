@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JS Quiz — Mode Niveaux</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="orb-yellow"></div>
+
+  <div class="quiz-wrapper">
+    <!-- Header avec niveau -->
+    <div class="quiz-header">
+      <div class="logo"><span>JS</span></div>
+      <div class="title-group">
+        <h1>JavaScript Quiz</h1>
+        <p>// mode niveaux 1-100</p>
+      </div>
+    </div>
+
+    <!-- Niveau actuel -->
+    <div class="level-indicator">
+      <div class="level-badge">
+        <span class="level-label">NIVEAU</span>
+        <span class="level-number" id="levelNumber">1</span>
+      </div>
+      <div class="level-difficulty" id="levelDifficulty">Débutant</div>
+    </div>
+
+    <!-- Progress -->
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="progress-label" id="progressLabel">Question 1 / ?</div>
+
+    <!-- Card -->
+    <div class="card fade-in" id="card">
+      <div id="quizContent"></div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
